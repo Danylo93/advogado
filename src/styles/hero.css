@@ -86,10 +86,10 @@
     --c: clamp(calc(0.6 * var(--u)), calc((100svh - var(--pe) * var(--u)) / 360), var(--u));
     --j-alt: 430;
     --j-topo: 14;
-    --f-alt: 84;
-    --f-topo: 256;
+    --f-alt: 72;
+    --f-topo: 270;
     --t-tam: 92;
-    --g-foco-0: 222;
+    --g-foco-0: 212;
     --g-foco-1: 330;
     --g-sigma: 40;
     --g-some-0: 340;
