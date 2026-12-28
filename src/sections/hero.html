@@ -1,0 +1,32 @@
+<section class="hero" id="topo" aria-labelledby="hero-titulo">
+  <!-- a geada: o leão da marca desenhado em WebGL, nítido em cima e fosco para baixo -->
+  <canvas class="hero__geada" aria-hidden="true"></canvas>
+
+  <div class="hero__palco">
+    <div class="hero__cena">
+      <!-- a vaga do leão: a geada lê esta caixa; a <img> só aparece se o WebGL não subir -->
+      <div class="hero__leao" aria-hidden="true">
+        <img src="/img/leao.svg" alt="" width="1664" height="1949" decoding="async">
+      </div>
+      <!-- o monograma. Para pôr o retrato do advogado no lugar, veja o LEIAME.md -->
+      <div class="hero__figura" data-parte="figura" aria-hidden="true">
+        <img class="hero__retrato" src="/img/vo.svg" alt="" width="1520" height="1198" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+
+    <h1 class="hero__titulo" id="hero-titulo" data-parte="titulo">
+      <span class="hero__metade hero__metade--e"><span class="hero__palavra" data-palavra>Vinícius</span></span>
+      <span class="hero__metade hero__metade--d"><span class="hero__palavra" data-palavra>Oliveira</span></span>
+    </h1>
+
+    <p class="hero__nome hero__nome--e" data-parte="texto">Advocacia</p>
+    <p class="hero__nome hero__nome--d" data-parte="texto">OAB/SP 478.783</p>
+
+    <p class="hero__apoio" data-parte="texto">Direito trabalhista, previdenciário e de família, explicado em português claro e com a lei na mão.</p>
+
+    <div class="hero__acoes" data-parte="texto">
+      <a class="botao" href="#contato"><span>Agendar consulta</span></a>
+      <p class="hero__plantao">Atendimento online, Zona Leste, SP</p>
+    </div>
+  </div>
+</section>

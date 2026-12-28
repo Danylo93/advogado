@@ -1,0 +1,34 @@
+<!-- COMO FUNCIONA O ATENDIMENTO: três passos em células com fio; a linha do recesso fecha o quadro.
+     Para mais um passo, copie um <li class="passo"> e troque o número de colunas de .passos em atendimento.css. -->
+<section class="atendimento" id="atendimento" aria-labelledby="atendimento-titulo">
+  <div class="cont">
+    <header class="atendimento__cabeca">
+      <h2 class="titulo-2" id="atendimento-titulo" data-revela>Como funciona <em>o atendimento</em></h2>
+      <p class="atendimento__apoio" data-revela>Online, de onde você estiver. Cada caso depende da análise, e é por ela que começamos.</p>
+    </header>
+
+    <div class="atendimento__quadro" data-revela-grupo>
+      <ol class="passos">
+        <li class="passo" data-revela>
+          <p class="passo__topo"><span class="passo__n" aria-hidden="true">1</span><span class="passo__quando">Por mensagem</span></p>
+          <h3 class="passo__titulo">Primeiro contato</h3>
+          <p class="passo__texto">Você escreve, conta em poucas linhas o que aconteceu e agenda a consulta.</p>
+        </li>
+        <li class="passo" data-revela>
+          <p class="passo__topo"><span class="passo__n" aria-hidden="true">2</span><span class="passo__quando">Online</span></p>
+          <h3 class="passo__titulo">Consulta</h3>
+          <p class="passo__texto">Conversamos sobre o caso, com as datas e os documentos em mãos: contrato, holerites, carta do INSS ou acordo de guarda.</p>
+        </li>
+        <li class="passo" data-revela>
+          <p class="passo__topo"><span class="passo__n" aria-hidden="true">3</span><span class="passo__quando">Com a lei na mão</span></p>
+          <h3 class="passo__titulo">Análise e caminhos</h3>
+          <p class="passo__texto">Explico o que a lei prevê para a sua situação, quais são os prazos e que caminhos existem.</p>
+        </li>
+      </ol>
+      <div class="plantao" data-revela>
+        <p class="plantao__texto">Já tem processo? <em>De 20 de dezembro a 20 de janeiro, os prazos processuais ficam suspensos.</em></p>
+        <a class="botao" href="#contato"><span>Agendar consulta</span></a>
+      </div>
+    </div>
+  </div>
+</section>

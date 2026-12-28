@@ -1,0 +1,42 @@
+<section class="contato" id="contato" data-fecho aria-labelledby="contato-titulo">
+  <div class="cont contato__grade">
+    <div class="contato__cabeca">
+      <h2 class="contato__titulo" id="contato-titulo" data-revela>Conte<br><em>o seu caso</em></h2>
+      <p class="contato__apoio" data-revela>Atendimento online, Zona Leste de São Paulo. Escreva e agende a sua consulta.</p>
+      <div class="contato__vias" data-revela>
+        <!-- data-conversa e data-canal: o destino e o nome vêm de src/contatos.js -->
+        <a class="botao" data-conversa href="https://ig.me/m/oliveiravinicius.adv" target="_blank" rel="noopener"><span>Chamar no <span data-canal>Instagram</span></span></a>
+      </div>
+    </div>
+
+    <form class="ficha" data-revela novalidate aria-label="Montar a mensagem">
+      <div class="campo">
+        <label class="campo__rotulo" for="f-nome">Seu nome</label>
+        <input class="campo__entrada" id="f-nome" name="nome" type="text" autocomplete="name" required>
+        <p class="campo__erro" id="f-nome-erro" hidden>Diga como devo chamar você.</p>
+      </div>
+      <div class="campo">
+        <label class="campo__rotulo" for="f-assunto">Assunto</label>
+        <select class="campo__entrada" id="f-assunto" name="assunto">
+          <option>Trabalho</option>
+          <option>INSS</option>
+          <option>Família</option>
+          <option>Outro assunto</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label class="campo__rotulo" for="f-caso">O que aconteceu?</label>
+        <textarea class="campo__entrada" id="f-caso" name="caso" rows="2" required></textarea>
+        <p class="campo__erro" id="f-caso-erro" hidden>Conte em poucas palavras o que aconteceu.</p>
+      </div>
+      <button class="botao ficha__enviar" type="submit"><span>Preparar mensagem</span></button>
+      <p class="ficha__nota">O site não guarda seus dados. A mensagem segue pela sua própria conversa no <span data-canal>Instagram</span>.</p>
+      <div class="ficha__ok" role="status" hidden>
+        <p class="ficha__aviso"></p>
+        <p class="ficha__previa"></p>
+        <a class="botao ficha__abre" href="https://ig.me/m/oliveiravinicius.adv" target="_blank" rel="noopener"><span>Abrir a conversa</span></a>
+        <button class="elo ficha__volta" type="button">Voltar e editar</button>
+      </div>
+    </form>
+  </div>
+</section>
